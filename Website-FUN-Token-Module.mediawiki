@@ -1,0 +1,29 @@
+// modules/funTokenModule.ts
+
+import { getFunBalance, buildFunTransferTx } from "../safevault/funToken";
+import { SafeApiKit } from "@safe-global/api-kit";
+
+export async function loadFunTokenData(provider, userAddress) {
+  const balance = await getFunBalance(provider, userAddress);
+  return {
+    symbol: "FUN",
+    decimals: 18,
+    balance,
+    address: "0x4FE664a594f11BB317B5E1a5a2E4AAB5032D870a",
+  };
+}
+
+export async function executeFunTransfer(
+  safeAddress,
+  provider,
+  to,
+  amount
+) {
+  const safeApi = new SafeApiKit({ provider });
+  const tx = buildFunTransferTx(to, amount);
+
+  return await safeApi.createTransaction({
+    safeAddress,
+    transactions: [tx],
+  });
+}
