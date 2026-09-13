@@ -1,0 +1,13 @@
+# Add FUN Token to Safe Tokenlist
+
+## Required Fields
+{
+  "chainId": 11155111,
+  "address": "0x4FE664a594f11BB317B5E1a5a2E4AAB5032D870a",
+  "symbol": "FUN",
+  "decimals": 18
+}
+
+## Notes
+- Logo optional
+- JSON must be valid UTF-8
