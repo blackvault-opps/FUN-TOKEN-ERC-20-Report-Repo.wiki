@@ -1,0 +1,22 @@
+import { ethers } from "ethers";
+import FUN_ABI from "../docs/FUNToken_ABI.json";
+
+export const FUN_ADDRESS = "0x4FE664a594f11BB317B5E1a5a2E4AAB5032D870a";
+
+export function getFunContract(provider: ethers.Provider) {
+  return new ethers.Contract(FUN_ADDRESS, FUN_ABI, provider);
+}
+
+export async function getFunBalance(provider: ethers.Provider, user: string) {
+  const contract = getFunContract(provider);
+  return contract.balanceOf(user);
+}
+
+export function buildFunTransferTx(to: string, amount: bigint) {
+  const iface = new ethers.Interface(FUN_ABI);
+  return {
+    to: FUN_ADDRESS,
+    data: iface.encodeFunctionData("transfer", [to, amount]),
+    value: "0"
+  };
+}
