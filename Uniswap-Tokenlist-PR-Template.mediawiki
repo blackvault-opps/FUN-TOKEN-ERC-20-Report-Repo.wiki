@@ -1,0 +1,14 @@
+# Add FUN Token to Uniswap Tokenlist
+
+## Token Entry
+{
+  "chainId": 11155111,
+  "address": "0x4FE664a594f11BB317B5E1a5a2E4AAB5032D870a",
+  "name": "FunToken",
+  "symbol": "FUN",
+  "decimals": 18,
+  "logoURI": "https://raw.githubusercontent.com/blackvault-opps/FUNTOKEN_Publication_Repo/main/assets/FUN/logo.png"
+}
+
+## Notes
+- Semantic version bump required
