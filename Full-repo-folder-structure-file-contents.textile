@@ -1,0 +1,48 @@
+FUN-TOKEN-ERC-20-Report-Repo/
+│
+├── README.md
+├── LICENSE.md
+│
+├── contracts/
+│   └── FunToken.sol
+│
+├── docs/
+│   ├── FUNToken_Overview.md
+│   ├── FUNToken_Technical_Report.md
+│   ├── FUNToken_Delegator_Research.md
+│   ├── FUNToken_Publication_Briefing.md
+│   ├── FUNToken_ABI.json
+│   └── FUNToken_Flattened.sol
+│
+├── wiki-export/
+│   ├── Token-Deployments/
+│   │   └── FUN-Token/
+│   │       ├── Overview.md
+│   │       ├── Deployment-Summary.md
+│   │       ├── Technical-Specification.md
+│   │       ├── Verification-Metadata.md
+│   │       ├── Test-Report.md
+│   │       └── Token-Metadata.md
+│   └── SafeVault-Integration/
+│       └── FUN-Integration.md
+│
+├── safevault/
+│   ├── funToken.ts
+│   └── safeTransactions.ts
+│
+├── web/
+│   ├── modules/
+│   │   └── funTokenModule.ts
+│   └── components/
+│       └── FunTokenDashboard.tsx
+│
+└── tokenlists/
+    ├── fun.tokenlist.json
+    ├── trustwallet/
+    │   └── README.md
+    ├── uniswap/
+    │   └── README.md
+    ├── metamask/
+    │   └── README.md
+    └── safe/
+        └── README.md
