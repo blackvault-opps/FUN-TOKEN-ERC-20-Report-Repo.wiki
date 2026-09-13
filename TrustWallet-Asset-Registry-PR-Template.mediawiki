@@ -1,0 +1,17 @@
+TrustWallet Asset Registry PR Template
+
+# Add FUN Token (Sepolia)
+
+## Folder Structure
+assets/blockchains/sepolia/assets/0x4FE664a594f11BB317B5E1a5a2E4AAB5032D870a/logo.png
+
+## Requirements
+- PNG 256x256
+- Checksums validated
+
+## Metadata
+{
+  "name": "FunToken",
+  "symbol": "FUN",
+  "decimals": 18
+}
