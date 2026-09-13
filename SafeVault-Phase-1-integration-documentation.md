@@ -49,3 +49,26 @@ Execution & confirmation:
 Safe signs and executes transaction.
 
 SafeVault polls for receipt and updates balance.
+
+interface FunBalance {
+  address: string;
+  balance: bigint;
+  decimals: number;
+  symbol: string;
+}
+
+interface SafeTransaction {
+  to: string;
+  data: string;
+  value: string;
+}
+
+5 Phase 1 completion criteria
+FUN visible in SafeVault asset list.
+
+Balance accurate for multiple Safes.
+
+Transfer flow tested end‑to‑end.
+
+Documentation frozen and tagged v1.0.0-FUN.
+
