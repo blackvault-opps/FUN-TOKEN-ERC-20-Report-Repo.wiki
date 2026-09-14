@@ -1,18 +1,9 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>FUN TOKEN</h1><p><strong>BLACKVAULT 
+<!--StartFragment--><html><head></head><body><h1>FUN TOKEN</h1> 
 
-TEST • EXPLORE • BUILD</strong></p><p>A Sepolia test token for exploring token behavior, wallet interactions, and development workflows.</p>
+_TEST • EXPLORE • BUILD</strong></p><p>_
 
-Network | Token symbol | Standard
--- | -- | --
-Ethereum Sepolia | FUN | ERC-20
-
-<hr><p><strong>FUN TOKEN</strong><br><em>Explore on Sepolia. Build with BlackVault.</em>
-</p></body></html><!--EndFragment-->
-
-</body>
-</html># FUN TOKEN
 
 **BLACKVAULT · TEST • EXPLORE • BUILD**
 
@@ -21,6 +12,7 @@ A Sepolia test token for exploring token behavior, wallet interactions, and deve
 |      Network     | Token symbol | Standard |
 | :--------------: | :----------: | :------: |
 | Ethereum Sepolia |    **FUN**   |  ERC-20  |
+
 
 [Overview](https://chatgpt.com/c/6aa715fd-4fa0-83e8-9906-31640f06082e#overview)
 
@@ -72,6 +64,28 @@ The following structure provides a path for expanding this wiki:
 | **Wallet Testing**    | Transfer examples, balance checks, and recorded observations.       |
 | **Deployment Notes**  | Deployment transactions, contract roles, and configuration details. |
 | **Development Guide** | Repository setup, branches, commits, and contributions.             |
+
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>FUN TOKEN</h1><p><strong>BlackVault Public Network · Ethereum Sepolia · FUN</strong></p><h3>A test token for exploring how BlackVault’s next features will work.</h3><p>FUN TOKEN (<strong>FUN</strong>) is an ERC-20 token deployed on Ethereum’s <strong>Sepolia test network</strong>. It provides a working token for exploring wallet interactions, testing application features, and understanding how token activity appears on the blockchain.</p><h2>What is FUN used for?</h2><p>FUN provides a practical asset for testing the actions people use when interacting with tokens: viewing a balance, receiving tokens, making transfers, and following transaction results.</p><p>Because these interactions happen on Sepolia, FUN supports a dedicated environment for experimentation and development. It gives BlackVault a way to explore ideas, observe their behavior, and refine the experience through hands-on testing.</p><h2>Future direction</h2><p>The proposed future role for FUN is to remain a reuable test asset as BlackVault develops its wallet interfaces and token features.</p>
+
+
+
+Planned Area            |   How FUN could be used   
+-- | --
+SafeVault deployment    |  Test token displays, balance updates, and transfer experiences             
+                           with a dedicated Sepolia environment.
+
+
+Interactive demonstrations 
+
+| Give users a practical introduction to receiving, sending, and viewing test tokens.
+Feature evaluation | Explore new interface features and gather feedback before incorporating them into broader products.
+Integration testing | Check how applications read token information and display transaction activity as development progresses.
+
+<h2>A continuing development role</h2><p>FUN’s usefulness extends beyond its initial deployment. A consistent test asset can support repeated testing, clearer demonstrations, and comparisons between versions of an application.</p><p>As these proposed uses take shape, this wiki will explain the available experiences and how users can participate.</p>
+
 
 ---
 
