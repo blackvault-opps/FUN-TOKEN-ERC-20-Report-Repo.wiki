@@ -1,7 +1,8 @@
-## Overview
-These objectives give FUN a continuing technical role beyond deployment: a consistent asset for testing how application behavior, account execution, and token accounting work together.
+# Overview
 ---
 FUN TOKEN is a test and reference asset within BlackVault. It provides a practical starting point for exploring how tokens appear in wallets, how transfers work, and how contract interactions are recorded on Sepolia.
+
+### These objectives give FUN a continuing technical role beyond deployment: a consistent asset for testing how application behavior, account execution, and token accounting work together
 
 This wiki is the starting point for understanding FUN and organizing the project’s technical references.
 
@@ -61,8 +62,7 @@ transferFrom(from, to, amount) | Supports authorized transfers from another acco
 Transfer and Approval events | Provide structured records of token transfers and successful approval calls.
 
 <p>These objectives give FUN a continuing technical role beyond deployment: a consistent asset for testing how application behavior, account execution, and token accounting work together.</p></body></html><!--EndFragment-->
-</body>
-</html># FUN TOKEN
+
 
 **BlackVault Public Network · ERC-20 · Ethereum Sepolia**
 
@@ -127,5 +127,5 @@ FUN’s proposed continuing role is to serve as a reusable Sepolia asset for eva
 | **Application regression testing** | Repeat defined token operations after software changes and compare interface results with contract state and transaction records.         |
 
 
-**FUN TOKEN**
+
 *Explore on Sepolia. Build with BlackVault.*
