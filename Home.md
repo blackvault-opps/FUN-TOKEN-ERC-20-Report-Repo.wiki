@@ -1,10 +1,11 @@
-# Overview
----
-FUN TOKEN is a test and reference asset within BlackVault. It provides a practical starting point for exploring how tokens appear in wallets, how transfers work, and how contract interactions are recorded on Sepolia.
+# FUN TOKEN
+<img width="125" height="125" alt="54 0KB FUN token image" src="https://github.com/user-attachments/assets/0f05eb1f-8ab6-41dd-bb78-a7c0496f215e" /><img width="125" height="125" alt="54 0KB FUN token image" src="https://github.com/user-attachments/assets/0f05eb1f-8ab6-41dd-bb78-a7c0496f215e" /><img width="125" height="125" alt="54 0KB FUN token image" src="https://github.com/user-attachments/assets/0f05eb1f-8ab6-41dd-bb78-a7c0496f215e" /><img width="125" height="125" alt="54 0KB FUN token image" src="https://github.com/user-attachments/assets/0f05eb1f-8ab6-41dd-bb78-a7c0496f215e" /><img width="125" height="125" alt="54 0KB FUN token image" src="https://github.com/user-attachments/assets/0f05eb1f-8ab6-41dd-bb78-a7c0496f215e" /><img width="125" height="125" alt="54 0KB FUN token image" src="https://github.com/user-attachments/assets/0f05eb1f-8ab6-41dd-bb78-a7c0496f215e" /><img width="125" height="125" alt="54 0KB FUN token image" src="https://github.com/user-attachments/assets/0f05eb1f-8ab6-41dd-bb78-a7c0496f215e" /><img width="125" height="125" alt="54 0KB FUN token image" src="https://github.com/user-attachments/assets/0f05eb1f-8ab6-41dd-bb78-a7c0496f215e" /><img width="125" height="125" alt="54 0KB FUN token image" src="https://github.com/user-attachments/assets/0f05eb1f-8ab6-41dd-bb78-a7c0496f215e" />
 
-### These objectives give FUN a continuing technical role beyond deployment: a consistent asset for testing how application behavior, account execution, and token accounting work together
 
 This wiki is the starting point for understanding FUN and organizing the project’s technical references.
+
+
+### These objectives give FUN a continuing technical role beyond deployment: a consistent asset for testing how application behavior, account execution, and token accounting work together a test and reference asset within BlackVault. It provides a practical starting point for exploring how tokens appear in wallets, how transfers work, and how contract interactions are recorded on Sepolia
 
 ## Explore FUN
 
